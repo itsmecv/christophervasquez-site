@@ -204,7 +204,7 @@ BASE = """<!DOCTYPE html>
 <footer class="site-footer">
   <p>&copy; Christopher Vasquez &middot; Seattle, WA</p>
   <p class="social">
-    <a href="https://social.threefoldeight.com/@itsmecv" rel="me">Mastodon</a>
+    <a href="https://fed.brid.gy/web/christophervasquez.net" rel="me">@christophervasquez.net@christophervasquez.net</a>
     &middot;
     <a href="https://www.linkedin.com/in/christopheravasquez/">LinkedIn</a>
   </p>
@@ -224,7 +224,7 @@ HCARD = """
     <p class="p-note">Technology leader in Seattle, WA. Product and engineering
     leadership, coffee, and nailing the fundamentals. This site is on the
     fediverse: follow {fediverse_handle} from Mastodon or any fediverse app.</p>
-    <p class="profile-links"><a class="u-url" rel="me" href="https://social.threefoldeight.com/@itsmecv">Mastodon</a></p>
+    <p class="profile-links"><a class="u-url" rel="me" href="https://fed.brid.gy/web/christophervasquez.net">@christophervasquez.net@christophervasquez.net</a></p>
   </div>
 </div>
 """
